@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&display=swap');
+
+/* --- Variáveis --- */
+:root {
+    --primary: #1E40AF;       /* azul escuro sofisticado */
+    --secondary: #3B82F6;     /* azul médio para gradientes */
+    --background: #0F172A;    /* fundo escuro */
+    --card-bg: #1E293B;        /* fundo dos blocos */
+    --text: #E5E7EB;           /* texto principal */
+    --muted: #9CA3AF;          /* texto secundário */
+    --radius: 12px;
+    --shadow: rgba(0, 0, 0, 0.7);
+    --font-body: 'Inter', sans-serif;
+    --font-title: 'Montserrat', sans-serif;
+}
+
+/* --- Reset --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 0;
+}
+
+/* --- Header --- */
+header {
+    text-align: center;
+    padding: 5rem 2rem;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    font-family: var(--font-title);
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #E0E7FF;
+}
+
+/* --- Main --- */
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* --- Seções --- */
+section {
+    background: var(--card-bg);
+    border-left: 5px solid var(--primary);
+    border-radius: var(--radius);
+    padding: 30px 25px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.85);
+}
+
+section h2 {
+    font-family: var(--font-title);
+    color: var(--primary);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+section p {
+    color: var(--text);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    max-width: 700px;
+}
+
+/* --- Imagem centralizada --- */
+section img {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    border: 4px solid var(--primary);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+    display: block;
+    margin: 20px auto;  /* centraliza a imagem */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+section img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.85);
+    border-color: var(--secondary);
+}
+
+/* --- Listas --- */
+ul, ol {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* --- Links --- */
+a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary);
+    text-shadow: 0 0 6px var(--primary);
+    text-decoration: underline;
+}
+
+/* --- Botões --- */
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    border-radius: 12px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+    font-family: var(--font-title);
+    margin-top: 15px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+    background: linear-gradient(90deg, var(--secondary), var(--primary));
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #111827;
+    color: var(--muted);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    font-size: 0.9em;
+}
+
+/* --- Responsividade --- */
+@media (max-width: 768px) {
+    main {
+        padding: 30px 15px;
+        gap: 30px;
+    }
+
+    section h2 {
+        font-size: 1.6rem;
+    }
+
+    section p {
+        font-size: 0.95rem;
+    }
+
+    section img {
+        max-width: 180px;
+    }
+}
